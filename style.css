@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: serif;
+    font-size: 1rem;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.outer-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+}
+
+.inner-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 210px;
+    height: 210px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.text {
+    color: white;
+    font-size: 23px;
+}
+
+.min {
+    font-size: 43px;
+}
+
+.sec {
+    font-size: 34px;
+}
+
+.msec {
+    font-size: 23px;
+}
+
+.button-wrapper {
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+    margin-top:30px;
+}
+
+.button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background-color: black;
+    color: white;
+}
+
+button:hover {
+    background-color: white;
+    color: black;
+}
+
+.laps {
+    list-style: none;
+    color: white;
+    height: 250px;
+    overflow: auto;
+    position: relative;
+    margin-top: 30px;
+}
+
+.laps::-webkit-scrollbar {
+    display: none;
+}
+
+.lap-item {
+    width: 250px;
+    display: block;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #444;
+    border-radius: 50px;
+    margin-bottom: 15px;
+}
+.number {
+    color: #ccc;
+}
+
+.timestamp {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.lap-clear-button {
+    position: fixed;
+    display: block;
+    z-index: 1000;
+    bottom: 30px;
+    width: 180px;
+    padding: 15px 0;
+    border-radius: 50px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid white;
+    color: white;
+    transform: translate(-50%);
+    left: 50%;
+    cursor: pointer;
+}
+
+.hidden {
+    visibility: hidden;
+}
